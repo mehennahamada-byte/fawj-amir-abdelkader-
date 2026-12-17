@@ -90,6 +90,32 @@ footer{background:#173d29;color:white;text-align:center;padding:20px;margin-top:
 <button onclick="loadLeaderTable('guardian_children','ربط الأولياء بالأبناء')">الروابط</button>
 <button onclick="loadLeaderTable('profiles','الحسابات')">الحسابات</button>
 </div>
+<div class="panel" id="addChildPanel">
+<h2>⚜️ إضافة كشاف وولي أمر</h2>
+
+<input id="childName" placeholder="الاسم الكامل للكشاف">
+<label>تاريخ الميلاد</label>
+<input id="birthDate" type="date">
+
+<select id="childUnit">
+<option value="">اختر الوحدة الكشفية</option>
+<option>الأشبال</option>
+<option>الكشافون</option>
+<option>الكشافون المتقدمون</option>
+<option>الجوالة</option>
+</select>
+
+<textarea id="childNotes" placeholder="ملاحظات عن الكشاف"></textarea>
+
+<hr>
+<h3>بيانات ولي الأمر</h3>
+<input id="parentName" placeholder="الاسم الكامل لولي الأمر">
+<input id="parentEmail" type="email" placeholder="البريد الإلكتروني">
+<input id="parentPassword" type="password" placeholder="كلمة مرور ولي الأمر">
+
+<button onclick="addChildAndGuardian()">حفظ الكشاف وولي أمره</button>
+<p id="addChildMessage" class="status"></p>
+</div>
 <div class="panel">
 <h2 id="leaderTableTitle">اختر قسماً من الأقسام أعلاه</h2>
 <p id="leaderStatus" class="muted"></p>
