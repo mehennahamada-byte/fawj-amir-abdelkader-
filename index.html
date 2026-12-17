@@ -133,7 +133,9 @@ async function loginParent() {
     .single();
 
   if (profileError || !profile) {
-    message.textContent = "لم يتم العثور على ملف الحساب.";
+    message.textContent = profileError
+  ? "تفاصيل الخطأ: " + profileError.message
+  : "لا يوجد سجل لهذا الحساب في profiles.";
     await supabaseClient.auth.signOut();
     return;
   }
