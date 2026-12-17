@@ -103,5 +103,18 @@ function loginParent() {
 </script>
 
 </body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://xrqfrwvesmrfpljslfki.supabase.co";
+const SUPABASE_KEY = "sb_publishable_aJyghuPRWsa2001Q5a7-cQ_A4uOJWCV";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("Supabase connected");
+</script>
 </html>
 <!-- تحديث الموقع -->
