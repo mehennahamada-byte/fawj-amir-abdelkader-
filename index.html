@@ -338,6 +338,56 @@ async function loadGuardianSection(table){
  displayRows("guardianData",data);
 }
 
+async function addChildAndGuardian(){
+ const message=document.getElementById("addChildMessage");
+
+ const childName=document.getElementById("childName").value.trim();
+ const birthDate=document.getElementById("birthDate").value;
+ const unit=document.getElementById("childUnit").value;
+ const notes=document.getElementById("childNotes").value.trim();
+ const parentName=document.getElementById("parentName").value.trim();
+ const parentEmail=document.getElementById("parentEmail").value.trim();
+ const parentPassword=document.getElementById("parentPassword").value;
+
+ if(!childName || !unit || !parentName || !parentEmail || !parentPassword){
+  message.textContent="يرجى ملء جميع البيانات المطلوبة.";
+  return;
+ }
+
+ message.textContent="جارٍ إنشاء الحساب وإضافة الكشاف...";
+
+ try{
+  const {data,error}=await supabaseClient.functions.invoke("smart-service",{
+   body:{
+    childName,
+    birthDate,
+    unit,
+    notes,
+    parentName,
+    parentEmail,
+    parentPassword
+   }
+  });
+
+  if(error) throw error;
+  if(data?.error) throw new Error(data.error);
+
+  message.textContent="تم إنشاء حساب ولي الأمر وإضافة الكشاف بنجاح ⚜️";
+
+  document.getElementById("childName").value="";
+  document.getElementById("birthDate").value="";
+  document.getElementById("childUnit").value="";
+  document.getElementById("childNotes").value="";
+  document.getElementById("parentName").value="";
+  document.getElementById("parentEmail").value="";
+  document.getElementById("parentPassword").value="";
+
+ }catch(error){
+  message.textContent="حدث خطأ: "+error.message;
+ }
+}
+
+
 async function logout(){
  await supabaseClient.auth.signOut();
  location.reload();
