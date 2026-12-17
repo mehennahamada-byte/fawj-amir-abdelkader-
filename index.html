@@ -1,86 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
 <meta charset="UTF-8">
-  <meta 
-    header {
-      background: #176b3a;
-      color: white;
-      padding: 35px 15px;
-    }
-    header h1 {
-      margin: 0 0 12px;
-      font-size: 26px;
-    }
-    main {
-      max-width: 650px;
-      margin: 25px auto;
-      padding: 15px;
-    }
-    .card {
-      background: white;
-      border-radius: 14px;
-      padding: 22px;
-      margin: 15px 0;
-      box-shadow: 0 3px 12px #00000010;
-    }
-    .card h2 {
-      color: #176b3a;
-    }
-    .button {
-      display: inline-block;
-      background: #176b3a;
-      color: white;
-      padding: 12px 25px;
-      border-radius: 9px;
-      text-decoration: none;
-      margin-top: 10px;
-    }
-    footer {
-      padding: 22px;
-      background: #173d29;
-      color: white;
-      margin-top: 30px;
-    }
-  </style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فضاء أولياء فوج الأمير عبد القادر</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f0f6f0;
+ color:#193c29;
+}
+header{
+ background:linear-gradient(135deg,#104b2c,#27834b);
+ color:white;
+ text-align:center;
+ padding:35px 15px;
+ border-bottom:5px solid #d7b64c;
+}
+.logo{font-size:65px;color:#f5d36b}
+header h1{font-size:25px;margin:10px 0}
+header p{line-height:1.7;margin:5px}
+main{max-width:800px;margin:auto;padding:15px}
+.card{
+ background:white;
+ padding:22px;
+ margin:18px 0;
+ border-radius:15px;
+ box-shadow:0 4px 15px #00000012;
+ text-align:center;
+}
+.card h2{color:#176b3b}
+.card p{line-height:1.9}
+.gold{color:#f5d36b}
+.login{
+ max-width:450px;
+ margin:25px auto;
+ background:white;
+ padding:25px;
+ border-radius:16px;
+ box-shadow:0 4px 18px #0002;
+}
+.login h2{text-align:center;color:#176b3b}
+input{
+ width:100%;
+ padding:14px;
+ margin:9px 0;
+ border:1px solid #ccd8ce;
+ border-radius:9px;
+ font-size:16px;
+}
+button{
+ width:100%;
+ padding:14px;
+ background:#176b3b;
+ color:white;
+ border:0;
+ border-radius:9px;
+ font-size:17px;
+ cursor:pointer;
+}
+button:disabled{opacity:.6}
+#loginMessage{
+ text-align:center;
+ line-height:1.8;
+ overflow-wrap:anywhere;
+}
+footer{
+ background:#173d29;
+ color:white;
+ text-align:center;
+ padding:25px;
+ margin-top:30px;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-  <h1>فضاء أولياء فوج الأمير عبد القادر</h1>
-  <p>معاً من أجل تربية كشفية متميزة</p>
+ <div class="logo">⚜️</div>
+ <h1>فضاء أولياء فوج الأمير عبد القادر</h1>
+ <p>الكشافة الإسلامية الجزائرية</p>
+ <p>محافظة ولاية سوق أهراس</p>
+ <p>فوج الأمير عبد القادر - بلدية مداوروش</p>
+ <p class="gold">معاً من أجل تربية كشفية متميزة</p>
 </header>
 
 <main>
-  <div class="card">
-    <h2>مرحباً بكم</h2>
-    <p>فضاء خاص بأولياء كشافينا لمتابعة النشاطات والمستجدات.</p>
-  </div>
+ <div class="card">
+  <h2>مرحباً بكم في فضاء الأولياء</h2>
+  <p>فضاء خاص بأولياء كشافينا لمتابعة الأبناء والاطلاع على نشاطات الفوج ومستجداته.</p>
+ </div>
 
-  <div class="card">
-    <h2>إعلانات الفوج</h2>
-    <p>ستظهر هنا إعلانات وأنشطة الفوج قريباً.</p>
-  </div>
+ <div class="card">
+  <h2>⚜️ إعلانات الفوج</h2>
+  <p>تابعوا آخر أخبار ونشاطات فوج الأمير عبد القادر.</p>
+ </div>
 
-  <div class="card">
-    <h2>متابعة الأبناء</h2>
-    <p>قريباً يمكنكم متابعة الحضور والغياب والاشتراكات.</p>
-  </div>
+ <div class="card">
+  <h2>متابعة الأبناء</h2>
+  <p>الحضور والغياب والاشتراكات والملاحظات والأنشطة الكشفية.</p>
+ </div>
+
+ <div class="card">
+  <h2>الوحدات الكشفية</h2>
+  <p>الأشبال - الكشافون - الكشافون المتقدمون - الجوالة</p>
+ </div>
+
+ <div class="card">
+  <h2>الاشتراك السنوي</h2>
+  <p>500 دج - الدفع نقداً لدى القائد.</p>
+ </div>
 </main>
 
-<footer>
-  فوج الأمير عبد القادر © 2026
-</footer>
-<section id="login" style="max-width:400px;margin:30px auto;padding:25px;background:#fff;border-radius:15px;text-align:center;box-shadow:0 3px 12px #ccc">
-  <h2 style="color:#176b3a">فضاء أولياء الأمور</h2>
-  <p>فوج الأمير عبد القادر – مداوروش</p>
+<section class="login">
+ <h2>تسجيل الدخول</h2>
+ <p style="text-align:center">فضاء أولياء الأمور والقادة</p>
 
-  <input id="username" type="email" placeholder="البريد الإلكتروني" style="width:90%;padding:12px;margin:8px">
-  <input id="password" type="password" placeholder="كلمة المرور" style="width:90%;padding:12px;margin:8px">
+ <input id="username" type="email" placeholder="البريد الإلكتروني">
+ <input id="password" type="password" placeholder="كلمة المرور">
 
-  <button onclick="loginParent()" style="background:#176b3a;color:white;padding:12px 30px;border:0;border-radius:8px">
-    دخول
-  </button>
-
-  <p id="loginMessage"></p>
+ <button id="loginButton" onclick="loginParent()">دخول</button>
+ <p id="loginMessage"></p>
 </section>
+
+<footer>
+ <p>فوج الأمير عبد القادر © 2026</p>
+ <p>الكشافة الإسلامية الجزائرية - مداوروش</p>
+</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
@@ -89,52 +140,68 @@ const SUPABASE_URL = "https://xrqfrwvesmrfpljslfki.supabase.co";
 const SUPABASE_KEY = "sb_publishable_aJyghuPRWsa2001Q5a7-cQ_A4uOJWCV";
 
 const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_KEY
+ SUPABASE_URL,
+ SUPABASE_KEY
 );
 
-console.log("Supabase connected");
-</script>
-<script>
-async function loginParent() {
-  const email = document.getElementById("username").value.trim();
-  const password = document.getElementById("password").value;
-  const message = document.getElementById("loginMessage");
+async function loginParent(){
+ const email=document.getElementById("username").value.trim();
+ const password=document.getElementById("password").value;
+ const message=document.getElementById("loginMessage");
+ const button=document.getElementById("loginButton");
 
-  message.textContent = "جارٍ التحقق من الحساب...";
+ if(!email || !password){
+  message.textContent="يرجى إدخال البريد الإلكتروني وكلمة المرور.";
+  return;
+ }
 
-  const { data, error } = await supabaseClient.auth.signInWithPassword({
-    email,
-    password
+ button.disabled=true;
+ message.textContent="جارٍ التحقق من الحساب...";
+
+ try{
+  const {data,error}=await supabaseClient.auth.signInWithPassword({
+   email:email,
+   password:password
   });
 
-  if (error) {
-    message.textContent = "البريد الإلكتروني أو كلمة المرور غير صحيحة.";
-    return;
+  if(error){
+   message.textContent="خطأ تسجيل الدخول: "+error.message;
+   return;
   }
 
-  const { data: profile, error: profileError } = await supabaseClient
-    .from("profiles")
-    .select("full_name, role")
-    .eq("id", data.user.id)
-    .single();
+  const {data:profile,error:profileError}=await supabaseClient
+   .from("profiles")
+   .select("id,full_name,role")
+   .eq("id",data.user.id)
+   .maybeSingle();
 
- if (profileError || !profile) {
-  message.textContent = profileError
-    ? "خطأ قاعدة البيانات: " + profileError.message
-    : "لا يوجد سجل لهذا الحساب.";
-  await supabaseClient.auth.signOut();
-  return;
-}
-
-  if (profile.role === "leader") {
-    message.textContent = "مرحباً بالقائد! لوحة التحكم قيد التجهيز.";
-  } else if (profile.role === "guardian") {
-    message.textContent = "مرحباً بك! فضاء متابعة الأبناء قيد التجهيز.";
+  if(profileError){
+   message.textContent="خطأ قراءة الحساب: "+profileError.message;
+   return;
   }
+
+  if(!profile){
+   message.textContent="لا يوجد ملف مرتبط بهذا الحساب.";
+   await supabaseClient.auth.signOut();
+   return;
+  }
+
+  if(profile.role==="leader"){
+   message.textContent="مرحباً بالقائد "+profile.full_name+"، تم تسجيل الدخول بنجاح.";
+  }else if(profile.role==="guardian"){
+   message.textContent="مرحباً بك "+profile.full_name+"، تم تسجيل الدخول بنجاح.";
+  }else{
+   message.textContent="هذا الحساب لا يملك صلاحية الدخول.";
+   await supabaseClient.auth.signOut();
+  }
+
+ }catch(error){
+  message.textContent="حدث خطأ: "+error.message;
+ }finally{
+  button.disabled=false;
+ }
 }
 </script>
 
 </body>
 </html>
-<!-- تحديث الموقع -->
