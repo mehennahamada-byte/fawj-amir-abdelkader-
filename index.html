@@ -81,6 +81,26 @@
 <footer>
   فوج الأمير عبد القادر © 2026
 </footer>
+<section id="login" style="max-width:400px;margin:30px auto;padding:25px;background:#fff;border-radius:15px;text-align:center;box-shadow:0 3px 12px #ccc">
+  <h2 style="color:#176b3a">فضاء أولياء الأمور</h2>
+  <p>فوج الأمير عبد القادر – مداوروش</p>
+
+  <input id="username" placeholder="اسم المستخدم" style="width:90%;padding:12px;margin:8px">
+  <input id="password" type="password" placeholder="كلمة المرور" style="width:90%;padding:12px;margin:8px">
+
+  <button onclick="loginParent()" style="background:#176b3a;color:white;padding:12px 30px;border:0;border-radius:8px">
+    دخول
+  </button>
+
+  <p id="loginMessage"></p>
+</section>
+
+<script>
+function loginParent() {
+  document.getElementById("loginMessage").textContent =
+    "سيتم تفعيل حسابات الأولياء بعد ربط قاعدة البيانات.";
+}
+</script>
 
 </body>
 </html>
