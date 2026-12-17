@@ -114,19 +114,35 @@ async function loginParent() {
   const password = document.getElementById("password").value;
   const message = document.getElementById("loginMessage");
 
-  message.textContent = "جارٍ تسجيل الدخول...";
+  message.textContent = "جارٍ التحقق من الحساب...";
 
   const { data, error } = await supabaseClient.auth.signInWithPassword({
-    email: email,
-    password: password
+    email,
+    password
   });
 
   if (error) {
-    message.textContent = "تعذر تسجيل الدخول. تحقق من بياناتك.";
+    message.textContent = "البريد الإلكتروني أو كلمة المرور غير صحيحة.";
     return;
   }
 
-  message.textContent = "تم تسجيل الدخول بنجاح.";
+  const { data: profile, error: profileError } = await supabaseClient
+    .from("profiles")
+    .select("full_name, role")
+    .eq("id", data.user.id)
+    .single();
+
+  if (profileError || !profile) {
+    message.textContent = "لم يتم العثور على ملف الحساب.";
+    await supabaseClient.auth.signOut();
+    return;
+  }
+
+  if (profile.role === "leader") {
+    message.textContent = "مرحباً بالقائد! لوحة التحكم قيد التجهيز.";
+  } else if (profile.role === "guardian") {
+    message.textContent = "مرحباً بك! فضاء متابعة الأبناء قيد التجهيز.";
+  }
 }
 </script>
 
