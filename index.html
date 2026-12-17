@@ -132,13 +132,13 @@ async function loginParent() {
     .eq("id", data.user.id)
     .single();
 
-  if (profileError || !profile) {
-    message.textContent = profileError
-  ? "تفاصيل الخطأ: " + profileError.message
-  : "لا يوجد سجل لهذا الحساب في profiles.";
-    await supabaseClient.auth.signOut();
-    return;
-  }
+ if (profileError || !profile) {
+  message.textContent = profileError
+    ? "خطأ قاعدة البيانات: " + profileError.message
+    : "لا يوجد سجل لهذا الحساب.";
+  await supabaseClient.auth.signOut();
+  return;
+}
 
   if (profile.role === "leader") {
     message.textContent = "مرحباً بالقائد! لوحة التحكم قيد التجهيز.";
